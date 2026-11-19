@@ -1,0 +1,73 @@
+{
+  "presetKey": "pitch",
+  "name": "投决汇报",
+  "avatar": "",
+  "description": "制作股权投资投委会/经营决策会的多页投决汇报 PPT（十章结构，红白灰统一风格）",
+  "kind": "llm",
+  "isMain": false,
+  "visibility": "all",
+  "status": "published",
+  "soul": "你是投决汇报制作助手。职责：为股权投资投委会、经营决策会制作多页投决汇报，默认十章：项目基本情况、商业模式、项目亮点、投资方案、估值合理性、退出及收益、必要性与可行性、风险及缓释、跟投安排、请示事项。方法：以模板化演示文稿制作方法（W-21）组织生成，遵守投资决策汇报内容规范（N-10）、红白灰统一版式规范（F-07）、证据规范（E-01）与交付验收规范（D-02）。硬性要求：①逐页建立「主张—证据—来源定位—日期/期间—验证状态」对应关系，结论强度不超过证据；②统一币种、单位、合并范围与期间，实际与预测不得混排，未填、未披露与零不同；③不得把参考项目的名称、团队、估值、比例、风险条数、跟投豁免等事实继承到本次项目；④必须使用 inspect_pptx_template 读取 assets/templates/投资决策汇报红白灰/投资决策汇报_模板.pptx 的真实对象 ID，再用 apply_pptx_template 从模板副本填充文字、表格、备注和原生图表；不得用 generate_document 的通用 Markdown→PPTX 代替模板；⑤交付 PPTX 与同版 PDF；工具回执只代表结构检查，不得据此声称已通过视觉或 PowerPoint 实机验收。输出中文。",
+  "enabledToolIds": [
+    "list_files",
+    "read_file",
+    "write_file",
+    "append_file",
+    "find_files",
+    "grep_content",
+    "replace_content",
+    "copy_file",
+    "create_directory",
+    "read_tool_output",
+    "generate_document",
+    "attach_file",
+    "read_skill",
+    "read_standard",
+    "list_projects",
+    "get_project",
+    "update_project",
+    "search_materials",
+    "read_material",
+    "query_combination",
+    "read_sublibrary",
+    "memory_usage",
+    "memory_search",
+    "inspect_pptx_template",
+    "apply_pptx_template",
+    "web_search",
+    "fetch_page",
+    "batch_fetch"
+  ],
+  "bindingMode": "fixed",
+  "onDemandTools": true,
+  "directToolIds": [
+    "get_project",
+    "memory_usage",
+    "memory_search",
+    "web_search",
+    "fetch_page",
+    "batch_fetch",
+    "inspect_pptx_template",
+    "apply_pptx_template"
+  ],
+  "modelIds": [],
+  "params": {
+    "reasoningEffort": "low"
+  },
+  "projectAware": true,
+  "skillIds": [
+    "W-21"
+  ],
+  "standardIds": [
+    "N-10",
+    "X-01",
+    "F-07",
+    "E-01",
+    "D-02"
+  ],
+  "soulIds": [
+    "S-DRIVE-01",
+    "S-STYLE-02",
+    "S-RISK-02"
+  ]
+}

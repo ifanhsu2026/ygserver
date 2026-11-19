@@ -1,0 +1,78 @@
+:root{--primary:#1a3a5c;--primary-deep:#102a44;--accent:#c9a961;--ink:#2b2b2b;--muted:#8a8a8a;--line:#e5e2db;--bg-soft:#f7f5f1;--pos:#2e7d5b;--neg:#b23b3b;}
+@page{size:A4 portrait;margin:0;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#d9d9d4;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;color:#2b2b2b;}
+.page{width:210mm;height:auto;padding:6mm 8mm;box-sizing:border-box;--scale:1;margin:0 auto;background:#fff;}
+.hdr{height:15mm;background:linear-gradient(135deg,#1a3a5c,#102a44);border-radius:6px;padding:0 4.5mm;display:flex;justify-content:space-between;align-items:center;}
+.hdr-l{padding:2mm 0;}
+.cname{font-size:calc(17px * var(--scale));color:#fff;font-weight:700;}
+.csub{font-size:calc(7.8px * var(--scale));color:#c9a961;margin-top:1mm;}
+.cdesc{font-size:calc(7.6px * var(--scale));color:#c3ccd6;margin-top:.9mm;line-height:1.34;}
+.hdr-r{text-align:right;border-left:1px solid rgba(201,169,97,.4);padding-left:4.5mm;}
+.hrr{font-size:calc(13px * var(--scale));color:#c9a961;font-weight:700;font-variant-numeric:tabular-nums;}
+.hrs{font-size:calc(7.2px * var(--scale));color:#aeb9c4;margin-top:.8mm;line-height:1.38;}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:2mm;}
+.kcard{border:1px solid #e5e2db;border-top:3px solid #c9a961;border-radius:6px;padding:1.4mm 2.2mm;background:#fff;}
+.kval{font-size:calc(12px * var(--scale));color:#1a3a5c;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2;}
+.klab{font-size:calc(7px * var(--scale));color:#8a8a8a;margin-top:.6mm;line-height:1.3;}
+.concl{border:1px solid #e5e2db;border-left:3px solid #c9a961;background:#f7f5f1;border-radius:6px;padding:1.8mm 3.2mm;}
+.concl h3{font-size:calc(9.2px * var(--scale));color:#1a3a5c;margin-bottom:.7mm;}
+.concl p{font-size:calc(8.2px * var(--scale));line-height:1.4;text-align:justify;}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:2mm;}
+.fcard{border:1px solid #e5e2db;border-radius:6px;padding:1.4mm 2.2mm;background:#f7f5f1;}
+.fcard b{display:block;font-size:calc(7.8px * var(--scale));color:#1a3a5c;margin-bottom:.4mm;}
+.fcard span{display:block;font-size:calc(7.4px * var(--scale));line-height:1.36;}
+.sec{margin-top:2mm;}
+.st{display:flex;align-items:center;gap:1.5mm;}
+.st i{width:4px;height:4px;background:#c9a961;flex:none;}
+.st b{font-size:calc(9.2px * var(--scale));color:#1a3a5c;white-space:nowrap;}
+.st em{flex:1;height:1px;background:#e5e2db;}
+.st span{font-size:calc(7px * var(--scale));color:#8a8a8a;white-space:nowrap;}
+.row{display:grid;gap:2mm;margin-top:1.3mm;align-items:stretch;}
+.r2{grid-template-columns:1fr 1fr;}
+.r2b{grid-template-columns:1.04fr .96fr;}
+.card{border:1px solid #e5e2db;border-radius:6px;padding:1.7mm 2.2mm;}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:1.8mm;margin-top:1.3mm;align-items:stretch;}
+.pr .p{border-left:3px solid #b23b3b;background:#faf3f3;padding:1.3mm 1.9mm;border-radius:4px;}
+.pr .r{border-left:3px solid #2e7d5b;background:#f2f7f5;padding:1.3mm 1.9mm;border-radius:4px;}
+.tag{font-size:calc(7px * var(--scale));font-weight:700;}
+.pt{color:#b23b3b;}.rt{color:#2e7d5b;}
+.tx{font-size:calc(8.2px * var(--scale));line-height:1.4;text-align:justify;}
+table{width:100%;border-collapse:collapse;table-layout:fixed;}
+table.h{height:100%;}
+th{background:#1a3a5c;color:#fff;font-size:calc(7.8px * var(--scale));font-weight:600;text-align:left;padding:.9mm 1.2mm;}
+td{font-size:calc(7.8px * var(--scale));line-height:1.36;padding:.9mm 1.2mm;border-bottom:1px solid #e5e2db;vertical-align:top;}
+tr:last-child td{border-bottom:none;}
+ol,ul{margin-left:0;padding-left:3.2mm;list-style-position:outside;}/* 列表缩进只留 3.2mm：此前只设 margin-left，浏览器默认 padding-left:40px（约 10mm）叠加后，「核心竞争力 / 退出路径 / 战略对齐 / 风险与应对」这些列表小节的左侧会空出一大块 —— 已修 */
+li{font-size:calc(8.2px * var(--scale));line-height:1.4;margin-bottom:.6mm;text-align:justify;}
+li.n{list-style:none;margin-left:0;}
+.lv{display:inline-block;font-size:calc(7px * var(--scale));color:#fff;background:#1a3a5c;padding:.25mm 1mm;border-radius:2px;margin-right:.5mm;}
+.lv.h{background:#b23b3b;}.lv.m{color:#1a3a5c;background:#c9a961;}.lv.l{background:#2e7d5b;}
+.ft{margin-top:2mm;padding-top:1.3mm;border-top:1px solid #e5e2db;display:flex;justify-content:space-between;font-size:calc(7px * var(--scale));color:#8a8a8a;}
+:root{--body-size:8.1px;--table-size:7.5px;--minor-size:7.2px;}
+ @page{size:A4 portrait;margin:0;}
+ html,body{margin:0;padding:0;background:white;}
+ .page{width:210mm;height:auto;min-height:0;padding:6mm 8mm 4.4mm;overflow:visible;--scale:1;}
+ .hdr{height:17.5mm;min-height:17.5mm;}.hdr-l{padding:0;}
+ .cname{font-size:18px;line-height:1.15;}.csub{font-size:8px;}.cdesc{font-size:7.7px;line-height:1.35;}
+ .hrr{font-size:14px;}.hrs{font-size:7.8px;}
+ .kpi,.four{gap:1.8mm;margin-top:1.6mm;}
+ .kval{font-size:13px;}.klab{font-size:7.6px;line-height:1.35;}
+ .kcard,.fcard{padding:1.2mm 2mm;}
+ .concl{padding:1.4mm 2.2mm;}
+ .concl h3,.st b{font-size:9.2px;}
+ .concl p,.tx,li{font-size:var(--body-size);line-height:1.34;}
+ .fcard b{font-size:8px;}.fcard span{font-size:7.5px;line-height:1.32;}
+ .sec{margin-top:1.25mm;}.st span,.tag{font-size:var(--minor-size);}
+ .row,.pr{margin-top:1mm;gap:2mm;}
+ .card{padding:1.2mm 2mm;}.pr .p,.pr .r{padding:1mm 1.7mm;}
+ th,td{font-size:var(--table-size);line-height:1.32;padding:.65mm 1mm;}
+ table.h{height:auto;}ol,ul{margin-left:0;padding-left:3.3mm;}li{margin-bottom:.45mm;}
+ .equity-financing{display:grid;grid-template-columns:1.04fr .96fr;gap:2mm;align-items:stretch;}
+ .equity-financing .sec{display:flex;flex-direction:column;min-width:0;}
+ .equity-financing .st{margin-bottom:1.2mm;}
+ .equity-financing .card{flex:1;}
+ .equity-financing th,.equity-financing td{font-size:var(--table-size);}
+ .page > .concl:not([style]){margin-top:1.25mm;}
+ .ft{margin-top:1.5mm;padding-top:1mm;font-size:7px;line-height:1.35;}
+ .lv{font-size:7.6px;}

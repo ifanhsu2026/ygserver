@@ -1,0 +1,7 @@
+bin/
+obj/
+node_modules
+dist/
+
+# 内部运维记录（线上机器地址、变更流水、故障复盘）—— 不入库
+deploy.internal.md

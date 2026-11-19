@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "seedVersion": 9,
+  "sublibraries": [
+    {
+      "prefix": "N",
+      "name": "内容规范",
+      "query": "改了它，说的东西会变吗？"
+    },
+    {
+      "prefix": "X",
+      "name": "表达规范",
+      "query": "改了它，怎么说会变吗？"
+    },
+    {
+      "prefix": "F",
+      "name": "格式规范",
+      "query": "改了它，看起来会变吗？"
+    },
+    {
+      "prefix": "E",
+      "name": "证据规范",
+      "query": "改了它，可信度会变吗？"
+    },
+    {
+      "prefix": "D",
+      "name": "交付规范",
+      "query": "改了它，交到手上的东西会变吗？"
+    }
+  ],
+  "skillPrefixes": [
+    {
+      "prefix": "G",
+      "name": "获取",
+      "desc": "界定问题、获取与检索资料"
+    },
+    {
+      "prefix": "R",
+      "name": "阅读",
+      "desc": "长文本处理、事实抽取与归纳"
+    },
+    {
+      "prefix": "A",
+      "name": "分析",
+      "desc": "公司、行业、财务、估值与风险分析"
+    },
+    {
+      "prefix": "W",
+      "name": "生成",
+      "desc": "组织论证并制作文档、图表与演示文稿"
+    },
+    {
+      "prefix": "Q",
+      "name": "检查",
+      "desc": "核验事实、审查计算、评估缺口与成品一致性"
+    }
+  ],
+  "standards": [
+    {
+      "id": "N-01",
+      "prefix": "N",
+      "name": "单页投资摘要内容",
+      "meta": false
+    },
+    {
+      "id": "N-02",
+      "prefix": "N",
+      "name": "汇报演示材料内容",
+      "meta": false
+    },
+    {
+      "id": "N-03",
+      "prefix": "N",
+      "name": "行业专题研究内容",
+      "meta": false
+    },
+    {
+      "id": "N-04",
+      "prefix": "N",
+      "name": "行业研究速报内容",
+      "meta": false
+    },
+    {
+      "id": "N-05",
+      "prefix": "N",
+      "name": "项目投资分析内容",
+      "meta": false
+    },
+    {
+      "id": "N-06",
+      "prefix": "N",
+      "name": "公文文种与内容",
+      "meta": false
+    },
+    {
+      "id": "N-07",
+      "prefix": "N",
+      "name": "长文本分析内容",
+      "meta": false
+    },
+    {
+      "id": "N-08",
+      "prefix": "N",
+      "name": "投决审议材料内容",
+      "meta": false
+    },
+    {
+      "id": "N-09",
+      "prefix": "N",
+      "name": "访谈与尽调问答内容",
+      "meta": false
+    },
+    {
+      "id": "N-10",
+      "prefix": "N",
+      "name": "投资决策汇报内容规范",
+      "meta": false
+    },
+    {
+      "id": "N-12",
+      "prefix": "N",
+      "name": "固定单页投资摘要内容",
+      "meta": false
+    },
+    {
+      "id": "N-90",
+      "prefix": "N",
+      "name": "子 Agent 组装规范",
+      "meta": true
+    },
+    {
+      "id": "N-91",
+      "prefix": "N",
+      "name": "Skill 编写与互通规范",
+      "meta": true
+    },
+    {
+      "id": "N-92",
+      "prefix": "N",
+      "name": "规范编写与重建规范",
+      "meta": true
+    },
+    {
+      "id": "X-01",
+      "prefix": "X",
+      "name": "投资研究表达",
+      "meta": false
+    },
+    {
+      "id": "X-02",
+      "prefix": "X",
+      "name": "公文语言表达",
+      "meta": false
+    },
+    {
+      "id": "F-01",
+      "prefix": "F",
+      "name": "单页摘要版式",
+      "meta": false
+    },
+    {
+      "id": "F-02",
+      "prefix": "F",
+      "name": "正式文档版式",
+      "meta": false
+    },
+    {
+      "id": "F-03",
+      "prefix": "F",
+      "name": "行政公文格式",
+      "meta": false
+    },
+    {
+      "id": "F-04",
+      "prefix": "F",
+      "name": "汇报演示版式",
+      "meta": false
+    },
+    {
+      "id": "F-05",
+      "prefix": "F",
+      "name": "数据表格与图表格式",
+      "meta": false
+    },
+    {
+      "id": "F-06",
+      "prefix": "F",
+      "name": "单页投资摘要固定格式",
+      "meta": false
+    },
+    {
+      "id": "F-07",
+      "prefix": "F",
+      "name": "投资决策汇报红白灰版式",
+      "meta": false
+    },
+    {
+      "id": "E-01",
+      "prefix": "E",
+      "name": "证据、口径与引用",
+      "meta": false
+    },
+    {
+      "id": "D-01",
+      "prefix": "D",
+      "name": "文件交付与验收",
+      "meta": false
+    },
+    {
+      "id": "D-02",
+      "prefix": "D",
+      "name": "投资决策汇报交付验收",
+      "meta": false
+    }
+  ],
+  "skills": [
+    {
+      "id": "G-01",
+      "prefix": "G",
+      "name": "问题界定与拆解",
+      "category": "界定与获取"
+    },
+    {
+      "id": "G-02",
+      "prefix": "G",
+      "name": "检索策略设计",
+      "category": "界定与获取"
+    },
+    {
+      "id": "G-03",
+      "prefix": "G",
+      "name": "外部资料搜集",
+      "category": "界定与获取"
+    },
+    {
+      "id": "G-04",
+      "prefix": "G",
+      "name": "内部资料检索",
+      "category": "界定与获取"
+    },
+    {
+      "id": "G-05",
+      "prefix": "G",
+      "name": "访谈提纲设计",
+      "category": "界定与获取"
+    },
+    {
+      "id": "G-06",
+      "prefix": "G",
+      "name": "小说热点素材归集",
+      "category": "独立副库"
+    },
+    {
+      "id": "R-01",
+      "prefix": "R",
+      "name": "文档结构建图",
+      "category": "长文本处理"
+    },
+    {
+      "id": "R-02",
+      "prefix": "R",
+      "name": "分段精读",
+      "category": "长文本处理"
+    },
+    {
+      "id": "R-03",
+      "prefix": "R",
+      "name": "分层压缩与摘要",
+      "category": "长文本处理"
+    },
+    {
+      "id": "R-04",
+      "prefix": "R",
+      "name": "事实与数据抽取",
+      "category": "长文本处理"
+    },
+    {
+      "id": "R-05",
+      "prefix": "R",
+      "name": "多源归纳与去重",
+      "category": "长文本处理"
+    },
+    {
+      "id": "R-06",
+      "prefix": "R",
+      "name": "访谈问答整理",
+      "category": "界定与获取"
+    },
+    {
+      "id": "R-07",
+      "prefix": "R",
+      "name": "跨文档口径对账",
+      "category": "长文本处理"
+    },
+    {
+      "id": "A-01",
+      "prefix": "A",
+      "name": "商业模式与需求验证",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-02",
+      "prefix": "A",
+      "name": "产业链与价值分配分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-03",
+      "prefix": "A",
+      "name": "市场规模测算",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-04",
+      "prefix": "A",
+      "name": "竞争与壁垒分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-05",
+      "prefix": "A",
+      "name": "技术路线与替代分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-06",
+      "prefix": "A",
+      "name": "政策作用分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-07",
+      "prefix": "A",
+      "name": "周期位置判定",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-08",
+      "prefix": "A",
+      "name": "景气指标设计",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-09",
+      "prefix": "A",
+      "name": "团队、治理与关联关系分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-10",
+      "prefix": "A",
+      "name": "财务质量与现金流分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-11",
+      "prefix": "A",
+      "name": "估值与情景测算",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-12",
+      "prefix": "A",
+      "name": "假设检验与反证",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-13",
+      "prefix": "A",
+      "name": "风险识别与分级",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-14",
+      "prefix": "A",
+      "name": "法律与交易约束分析",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-15",
+      "prefix": "A",
+      "name": "投资判断",
+      "category": "投资分析"
+    },
+    {
+      "id": "A-16",
+      "prefix": "A",
+      "name": "行动与复评计划",
+      "category": "投资分析"
+    },
+    {
+      "id": "W-01",
+      "prefix": "W",
+      "name": "论证组织与文本改写",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-02",
+      "prefix": "W",
+      "name": "问题清单与答复组织",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-03",
+      "prefix": "W",
+      "name": "公文起草与修订",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-04",
+      "prefix": "W",
+      "name": "HTML 文档构建",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-05",
+      "prefix": "W",
+      "name": "Word 文档制作",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-06",
+      "prefix": "W",
+      "name": "PDF 转换与分页处理",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-07",
+      "prefix": "W",
+      "name": "图表设计与实现",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-20",
+      "prefix": "W",
+      "name": "数据表格制作",
+      "category": "表达与制作"
+    },
+    {
+      "id": "W-21",
+      "prefix": "W",
+      "name": "模板化演示文稿制作",
+      "category": "生成资料"
+    },
+    {
+      "id": "Q-01",
+      "prefix": "Q",
+      "name": "事实主张与来源核验",
+      "category": "核验与评审"
+    },
+    {
+      "id": "Q-02",
+      "prefix": "Q",
+      "name": "论证与计算审查",
+      "category": "核验与评审"
+    },
+    {
+      "id": "Q-03",
+      "prefix": "Q",
+      "name": "证据缺口评估",
+      "category": "核验与评审"
+    },
+    {
+      "id": "Q-04",
+      "prefix": "Q",
+      "name": "成品一致性检查",
+      "category": "核验与评审"
+    }
+  ],
+  "combinations": [
+    {
+      "code": "C-001",
+      "name": "单页投资摘要"
+    },
+    {
+      "code": "C-002",
+      "name": "行业研究速报"
+    },
+    {
+      "code": "C-003",
+      "name": "行业专题研究"
+    },
+    {
+      "code": "C-004",
+      "name": "长文本分析与口径对账"
+    },
+    {
+      "code": "C-005",
+      "name": "项目投资与投决材料"
+    },
+    {
+      "code": "C-006",
+      "name": "公文起草与排版"
+    },
+    {
+      "code": "C-007",
+      "name": "访谈与尽调问答"
+    },
+    {
+      "code": "C-008",
+      "name": "小说热点素材收集"
+    },
+    {
+      "code": "C-009",
+      "name": "投资决策汇报PPT·红白灰"
+    }
+  ],
+  "retiredStandardIDsNote": "以下编号是 YaoGuang 为解决「v3 母版与运行时 seed 同号不同义」而硬退役的历史旧号。YGServer 只迁运行时 seed，25 条规范编号本身唯一且无冲突，因此该表仅作历史记录，不据此拦截任何编号（组合 C-009 引用的 F-07 仍然有效）。",
+  "retiredStandardIDs": [
+    "D-08",
+    "D-11",
+    "F-06",
+    "F-07",
+    "N-11"
+  ],
+  "standardRedirects": {
+    "N-01": [
+      "N-01"
+    ],
+    "N-02": [
+      "N-02"
+    ],
+    "X-01": [
+      "X-01"
+    ],
+    "X-02": [
+      "X-01"
+    ],
+    "X-03": [
+      "X-01"
+    ],
+    "F-01": [
+      "F-01"
+    ],
+    "F-02": [
+      "F-04"
+    ],
+    "F-03": [
+      "F-03"
+    ],
+    "E-01": [
+      "E-01"
+    ],
+    "E-02": [
+      "E-01"
+    ],
+    "D-01": [
+      "D-01"
+    ],
+    "D-02": [
+      "D-01"
+    ],
+    "N-03": [
+      "N-03"
+    ],
+    "D-03": [
+      "D-01"
+    ],
+    "N-04": [
+      "N-02"
+    ],
+    "X-04": [
+      "X-01"
+    ],
+    "F-04": [
+      "F-04"
+    ],
+    "N-05": [
+      "N-05"
+    ],
+    "X-05": [
+      "X-01",
+      "F-02",
+      "E-01"
+    ],
+    "D-04": [
+      "N-05",
+      "E-01",
+      "D-01"
+    ],
+    "D-05": [
+      "N-03",
+      "E-01",
+      "D-01"
+    ],
+    "N-06": [
+      "N-06"
+    ],
+    "X-06": [
+      "X-02"
+    ],
+    "D-06": [
+      "D-01"
+    ],
+    "F-05": [
+      "F-05"
+    ],
+    "D-07": [
+      "F-05",
+      "D-01"
+    ],
+    "F-08": [
+      "F-02"
+    ],
+    "F-09": [
+      "F-02",
+      "F-01"
+    ],
+    "F-10": [
+      "F-02"
+    ],
+    "D-09": [
+      "N-09",
+      "D-01"
+    ],
+    "N-09": [
+      "N-05",
+      "N-08"
+    ],
+    "N-10": [
+      "N-07"
+    ],
+    "F-11": [
+      "F-02"
+    ],
+    "E-03": [
+      "E-01"
+    ],
+    "D-10": [
+      "E-01",
+      "D-01"
+    ],
+    "E-04": [
+      "E-01"
+    ]
+  }
+}
